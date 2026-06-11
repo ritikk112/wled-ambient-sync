@@ -1,0 +1,5 @@
+.venv/
+sync.log
+audio_device.json
+*.bin
+.DS_Store
